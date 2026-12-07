@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-credit-risk-agent"
+version = "0.1.0"
+description = "Production-grade lending credit-risk platform: strict intake, bureau-style signal aggregation, rule-based risk scoring, affordability checks, adverse-action reason codes, fairness monitoring, and approval-gated credit decisions."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md"]
